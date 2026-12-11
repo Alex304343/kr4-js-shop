@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Барная стойка «Стойка»">
+<rect width="400" height="300" fill="#E7ECEA"/>
+<rect x="0" y="262" width="400" height="38" fill="#000" opacity=".06"/>
+<rect x="70" y="70" width="260" height="14" fill="#B98A4E" /><rect x="70" y="84" width="260" height="8" fill="#8A5F33" /><rect x="90" y="92" width="10" height="168" fill="#1D3A5F" /><rect x="300" y="92" width="10" height="168" fill="#1D3A5F" /><rect x="90" y="190" width="220" height="8" fill="#1D3A5F" opacity=".7"/><rect x="90" y="140" width="220" height="6" fill="#1D3A5F" opacity=".4"/>
+</svg>

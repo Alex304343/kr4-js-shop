@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Круглый обеденный стол «Круг»">
+<rect width="400" height="300" fill="#E7ECEA"/>
+<rect x="0" y="262" width="400" height="38" fill="#000" opacity=".06"/>
+<ellipse cx="200" cy="130" rx="130" ry="24" fill="#8A5F33"/><ellipse cx="200" cy="122" rx="130" ry="24" fill="#B98A4E"/><rect x="188" y="140" width="24" height="100" fill="#1D3A5F" /><rect x="140" y="240" width="120" height="10" fill="#1D3A5F" />
+</svg>
