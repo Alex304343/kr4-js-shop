@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Раскладной стол «Трансформер»">
+<rect width="400" height="300" fill="#E7ECEA"/>
+<rect x="0" y="262" width="400" height="38" fill="#000" opacity=".06"/>
+<polygon points="40,118 112,110 112,126 40,134" fill="#B98A4E"/><polygon points="360,118 288,110 288,126 360,134" fill="#B98A4E"/><rect x="112" y="106" width="176" height="16" fill="#B98A4E" /><rect x="112" y="122" width="176" height="10" fill="#8A5F33" /><rect x="120" y="132" width="12" height="112" fill="#1D3A5F" /><rect x="268" y="132" width="12" height="112" fill="#1D3A5F" /><rect x="200" y="106" width="2" height="16" fill="#8A5F33" />
+</svg>

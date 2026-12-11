@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог столов из массива: обеденные, письменные, журнальные и барные. Цены, размеры, фото.">
+  <title>Каталог столов — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-mark" src="images/logo.svg" alt="" width="36" height="21">
+        Верстак
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Каталог</li>
+          </ol>
+        </nav>
+        <h1 class="page-head__title">Каталог столов</h1>
+      </div>
+    </div>
+
+    <div class="catalog container">
+      <aside class="filters" aria-labelledby="filters-title">
+        <h2 class="filters__title" id="filters-title">Фильтры</h2>
+        <form class="filters__form" action="catalog.html" method="get">
+          <fieldset class="filters__group">
+            <legend class="filters__legend">Тип стола</legend>
+            <label class="filters__option" for="f-dining"><input id="f-dining" name="type" type="checkbox" value="dining"> Обеденные</label>
+            <label class="filters__option" for="f-desk"><input id="f-desk" name="type" type="checkbox" value="desk"> Письменные</label>
+            <label class="filters__option" for="f-coffee"><input id="f-coffee" name="type" type="checkbox" value="coffee"> Журнальные</label>
+            <label class="filters__option" for="f-bar"><input id="f-bar" name="type" type="checkbox" value="bar"> Барные</label>
+          </fieldset>
+          <div class="filters__group">
+            <label class="filters__legend" for="f-price">Цена</label>
+            <select class="filters__select" id="f-price" name="price">
+              <option value="">Любая</option>
+              <option value="10">до 10 000 ₽</option>
+              <option value="20">до 20 000 ₽</option>
+              <option value="30">до 30 000 ₽</option>
+            </select>
+          </div>
+          <button class="button filters__button" type="submit" disabled>Применить</button>
+          <p class="filters__note">это мок :)</p>
+        </form>
+      </aside>
+
+      <section class="catalog__list" id="cards" aria-labelledby="cards-title">
+        <h2 class="visually-hidden" id="cards-title">Список столов</h2>
+        <div class="card-grid card-grid--catalog">
+        <article class="product-card product-card--hit">
+          <span class="product-card__badge product-card__badge--hit">Хит</span>
+          <img class="product-card__image" src="images/reika-oak-800.webp"
+            srcset="images/reika-oak-400.webp 400w, images/reika-oak-800.webp 800w, images/reika-oak-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Письменный стол «Рейка»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Письменные</p>
+            <h3 class="product-card__title">Письменный стол «Рейка»</h3>
+            <p class="product-card__description">Лаконичный стол из дуба с широкой столешницей и узкими боковыми опорами.</p>
+            <p class="product-card__price">14 900 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img class="product-card__image" src="images/topolya-800.webp"
+            srcset="images/topolya-400.webp 400w, images/topolya-800.webp 800w, images/topolya-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Обеденный стол «Тополь»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Обеденные</p>
+            <h3 class="product-card__title">Обеденный стол «Тополь»</h3>
+            <p class="product-card__description">Стол на шесть персон 1600×800 мм. Массив ясеня, масляное покрытие.</p>
+            <p class="product-card__price">21 500 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card product-card--discount">
+          <span class="product-card__badge product-card__badge--discount">Скидка</span>
+          <img class="product-card__image" src="images/luna-800.webp"
+            srcset="images/luna-400.webp 400w, images/luna-800.webp 800w, images/luna-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Журнальный стол «Луна»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Журнальные</p>
+            <h3 class="product-card__title">Журнальный стол «Луна»</h3>
+            <p class="product-card__description">Круглая столешница 90 см на четырёх наклонных ножках.</p>
+            <p class="product-card__price">7 900 ₽ <s class="product-card__old-price">9 900 ₽</s></p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img class="product-card__image" src="images/shturman-800.webp"
+            srcset="images/shturman-400.webp 400w, images/shturman-800.webp 800w, images/shturman-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Письменный стол «Штурман»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Письменные</p>
+            <h3 class="product-card__title">Письменный стол «Штурман»</h3>
+            <p class="product-card__description">Рабочий стол с тумбой на три ящика и кабель-каналом под столешницей.</p>
+            <p class="product-card__price">18 700 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img class="product-card__image" src="images/mostik-800.webp"
+            srcset="images/mostik-400.webp 400w, images/mostik-800.webp 800w, images/mostik-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Барный стол «Мостик»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Барные</p>
+            <h3 class="product-card__title">Барный стол «Мостик»</h3>
+            <p class="product-card__description">Высота 105 см, подножка из стали. Подходит для кухни-гостиной.</p>
+            <p class="product-card__price">12 400 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card product-card--new">
+          <span class="product-card__badge product-card__badge--new">Новинка</span>
+          <img class="product-card__image" src="images/transformer-800.webp"
+            srcset="images/transformer-400.webp 400w, images/transformer-800.webp 800w, images/transformer-1200.webp 1200w"
+            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
+            alt="Раскладной стол «Трансформер»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Обеденные</p>
+            <h3 class="product-card__title">Раскладной стол «Трансформер»</h3>
+            <p class="product-card__description">Из 80 в 140 см за десять секунд: боковые створки поднимаются без инструмента.</p>
+            <p class="product-card__price">16 300 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner container">
+      <section class="site-footer__col" aria-labelledby="footer-about">
+        <h2 class="site-footer__title" id="footer-about">Верстак</h2>
+        <p class="site-footer__text">Столы из массива, которые делают в мастерской под Москвой.</p>
+      </section>
+      <nav class="site-footer__col" aria-labelledby="footer-links">
+        <h2 class="site-footer__title" id="footer-links">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные столы</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <section class="site-footer__col" aria-labelledby="footer-contacts">
+        <h2 class="site-footer__title" id="footer-contacts">Контакты</h2>
+        <address class="site-footer__text">
+          Москва, ул. Столярная, 12<br>
+          <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+          <a class="site-footer__link" href="mailto:hello@verstak.example">hello@verstak.example</a>
+        </address>
+      </section>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

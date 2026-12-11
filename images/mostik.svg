@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Барный стол «Мостик»">
+<rect width="400" height="300" fill="#E7ECEA"/>
+<rect x="0" y="262" width="400" height="38" fill="#000" opacity=".06"/>
+<rect x="110" y="62" width="180" height="14" fill="#B98A4E" /><rect x="120" y="76" width="160" height="8" fill="#8A5F33" /><rect x="124" y="84" width="10" height="176" fill="#1D3A5F" /><rect x="266" y="84" width="10" height="176" fill="#1D3A5F" /><rect x="124" y="200" width="152" height="8" fill="#1D3A5F" opacity=".75"/>
+</svg>

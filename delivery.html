@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сроки и стоимость доставки столов по Москве и области, условия сборки и уход за столешницей.">
+  <title>Доставка и сборка — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-mark" src="images/logo.svg" alt="" width="36" height="21">
+        Верстак
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="delivery.html" aria-current="page">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Доставка</li>
+          </ol>
+        </nav>
+        <h1 class="page-head__title">Доставка и сборка</h1>
+        <p class="page-head__lead">Привозим стол в собранном виде или собираем на месте. Стоимость зависит от расстояния от МКАД.</p>
+      </div>
+    </div>
+
+    <div class="layout container">
+      <section class="layout__main" aria-labelledby="zones-title">
+        <h2 class="section__title" id="zones-title">Стоимость и сроки</h2>
+        <div class="table-wrapper" role="region" aria-label="Условия доставки по зонам" tabindex="0">
+          <table class="data-table data-table--stack data-table--scroll">
+            <caption class="data-table__caption">Условия доставки по зонам</caption>
+            <thead>
+              <tr><th scope="col">Зона</th><th scope="col">Срок</th><th scope="col">Доставка</th><th scope="col">Сборка</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Москва в пределах МКАД</th><td data-label="Срок">1–2 дня</td><td data-label="Доставка">бесплатно</td><td data-label="Сборка">бесплатно</td></tr>
+              <tr><th scope="row">До 30 км от МКАД</th><td data-label="Срок">2–3 дня</td><td data-label="Доставка">1 500 ₽</td><td data-label="Сборка">бесплатно</td></tr>
+              <tr><th scope="row">От 30 до 100 км</th><td data-label="Срок">3–5 дней</td><td data-label="Доставка">3 500 ₽</td><td data-label="Сборка">1 000 ₽</td></tr>
+              <tr><th scope="row">Самовывоз из мастерской</th><td data-label="Срок">в день заказа</td><td data-label="Доставка">0 ₽</td><td data-label="Сборка">не нужна</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="section__title delivery__subtitle" id="care">Уход за столом</h2>
+        <p class="delivery__text">Протирайте столешницу влажной тканью, а не мокрой. Раз в полгода наносите воск: набор идёт в комплекте. Горячее ставьте на подставку, даже если масло выдерживает 80 °C.</p>
+      </section>
+
+      <aside class="layout__aside note" aria-labelledby="delivery-note">
+        <h2 class="note__title" id="delivery-note">Перед доставкой</h2>
+        <ul class="note__list note__list--plain">
+          <li>Проверьте ширину дверных проёмов: стол в собранном виде проходит в проём от 80 см.</li>
+          <li>Освободите место для сборки примерно 2 × 2 м.</li>
+          <li>Мы позвоним за час до приезда.</li>
+        </ul>
+        <a class="button" href="order.html">Оставить заявку</a>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner container">
+      <section class="site-footer__col" aria-labelledby="footer-about">
+        <h2 class="site-footer__title" id="footer-about">Верстак</h2>
+        <p class="site-footer__text">Столы из массива, которые делают в мастерской под Москвой. Работаем с 2014 года.</p>
+      </section>
+      <nav class="site-footer__col" aria-labelledby="footer-links">
+        <h2 class="site-footer__title" id="footer-links">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные столы</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <section class="site-footer__col" aria-labelledby="footer-contacts">
+        <h2 class="site-footer__title" id="footer-contacts">Контакты</h2>
+        <address class="site-footer__text">
+          Москва, ул. Столярная, 12<br>
+          <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+          <a class="site-footer__link" href="mailto:hello@verstak.example">hello@verstak.example</a>
+        </address>
+      </section>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

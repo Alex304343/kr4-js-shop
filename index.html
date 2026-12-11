@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Интернет-магазин столов из дуба и ясеня: обеденные, письменные, журнальные и барные. Размеры под вашу комнату.">
+  <title>Верстак — столы из массива для дома и офиса</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-mark" src="images/logo.svg" alt="" width="36" height="21">
+        Верстак
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Столы, которые делают под вашу комнату</h1>
+          <p class="hero__lead">Обеденные, письменные, журнальные и барные. Массив дуба и ясеня, масляное покрытие, размеры можно изменить на 10 см без доплаты.</p>
+          <div class="hero__actions">
+            <a class="button" href="catalog.html">Смотреть каталог</a>
+            <a class="button button--secondary" href="#popular">Популярные столы</a>
+          </div>
+        </div>
+        <figure class="plan hero__plan">
+          <div class="plan__board">
+            <img class="plan__image" src="images/table-line.svg" alt="Силуэт письменного стола в разрезе чертежа">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="popular-title">Популярные столы</h2>
+          <a class="section__link" href="catalog.html">Весь каталог</a>
+        </div>
+        <div class="card-grid">
+        <article class="product-card product-card--hit">
+          <span class="product-card__badge product-card__badge--hit">Хит</span>
+          <img class="product-card__image" src="images/reika-oak-800.webp"
+            srcset="images/reika-oak-400.webp 400w, images/reika-oak-800.webp 800w, images/reika-oak-1200.webp 1200w"
+            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
+            alt="Письменный стол «Рейка»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Письменные</p>
+            <h3 class="product-card__title">Письменный стол «Рейка»</h3>
+            <p class="product-card__description">Лаконичный стол из дуба с широкой столешницей и узкими боковыми опорами.</p>
+            <p class="product-card__price">14 900 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card product-card--discount">
+          <span class="product-card__badge product-card__badge--discount">Скидка</span>
+          <img class="product-card__image" src="images/luna-800.webp"
+            srcset="images/luna-400.webp 400w, images/luna-800.webp 800w, images/luna-1200.webp 1200w"
+            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
+            alt="Журнальный стол «Луна»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Журнальные</p>
+            <h3 class="product-card__title">Журнальный стол «Луна»</h3>
+            <p class="product-card__description">Круглая столешница 90 см на четырёх наклонных ножках.</p>
+            <p class="product-card__price">7 900 ₽ <s class="product-card__old-price">9 900 ₽</s></p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="product-card product-card--new">
+          <span class="product-card__badge product-card__badge--new">Новинка</span>
+          <img class="product-card__image" src="images/transformer-800.webp"
+            srcset="images/transformer-400.webp 400w, images/transformer-800.webp 800w, images/transformer-1200.webp 1200w"
+            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
+            alt="Раскладной стол «Трансформер»" width="400" height="300" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Обеденные</p>
+            <h3 class="product-card__title">Раскладной стол «Трансформер»</h3>
+            <p class="product-card__description">Из 80 в 140 см за десять секунд: боковые створки поднимаются без инструмента.</p>
+            <p class="product-card__price">16 300 ₽</p>
+            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 class="section__title" id="reviews-title">Отзывы покупателей</h2>
+        <div class="reviews">
+          <figure class="review">
+            <blockquote class="review__quote">Заказали «Тополь» на 180 см, потому что в нашу кухню стандартный не влезал. Привезли и собрали за час.</blockquote>
+            <figcaption class="review__author">Марина, Химки</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote class="review__quote">Работаю за «Рейкой» уже год. Столешница ровная, пахнет деревом, а не клеем.</blockquote>
+            <figcaption class="review__author">Андрей, Москва</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote class="review__quote">«Трансформер» в двухкомнатной квартире спасает: в обычные дни стоит у стены, в праздники сидит восемь человек.</blockquote>
+            <figcaption class="review__author">Ольга, Мытищи</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <h2 class="section__title" id="faq-title">Вопросы и ответы</h2>
+        <details class="faq">
+          <summary class="faq__question">Сколько делается стол?</summary>
+          <p class="faq__answer">Стандартные модели: от 7 до 14 дней. Если меняем размеры, срок остаётся тем же.</p>
+        </details>
+        <details class="faq">
+          <summary class="faq__question">Можно выбрать цвет масла?</summary>
+          <p class="faq__answer">Да. Доступны прозрачное, светлый дуб и орех. Образцы покажем в мастерской или пришлём по почте.</p>
+        </details>
+        <details class="faq">
+          <summary class="faq__question">Как оплатить заказ?</summary>
+          <p class="faq__answer">Предоплата 30% после согласования размеров, остальное при получении. Принимаем карты и переводы.</p>
+        </details>
+        <p class="faq__more">Не нашли ответ? <a href="contacts.html">Напишите нам</a> или <a href="order.html">оставьте заявку</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner container">
+      <section class="site-footer__col" aria-labelledby="footer-about">
+        <h2 class="site-footer__title" id="footer-about">Верстак</h2>
+        <p class="site-footer__text">Столы из массива, которые делают в мастерской под Москвой. Работаем с 2014 года.</p>
+      </section>
+      <nav class="site-footer__col" aria-labelledby="footer-links">
+        <h2 class="site-footer__title" id="footer-links">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные столы</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <section class="site-footer__col" aria-labelledby="footer-contacts">
+        <h2 class="site-footer__title" id="footer-contacts">Контакты</h2>
+        <address class="site-footer__text">
+          Москва, ул. Столярная, 12<br>
+          <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+          <a class="site-footer__link" href="mailto:hello@verstak.example">hello@verstak.example</a>
+        </address>
+      </section>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

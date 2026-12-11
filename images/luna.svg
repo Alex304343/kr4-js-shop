@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Журнальный стол «Луна»">
+<rect width="400" height="300" fill="#E7ECEA"/>
+<rect x="0" y="262" width="400" height="38" fill="#000" opacity=".06"/>
+<g stroke="#1D3A5F" stroke-width="9" stroke-linecap="round"><line x1="150" y1="170" x2="125" y2="248"/><line x1="250" y1="170" x2="275" y2="248"/><line x1="180" y1="176" x2="170" y2="252" opacity=".6"/><line x1="220" y1="176" x2="230" y2="252" opacity=".6"/></g><ellipse cx="200" cy="158" rx="118" ry="26" fill="#8A5F33"/><ellipse cx="200" cy="150" rx="118" ry="26" fill="#B98A4E"/>
+</svg>
