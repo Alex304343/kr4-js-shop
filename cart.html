@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Корзина магазина «Верстак»: выбранные столы, сумма заказа и промокод.">
+  <title>Корзина — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-mark" src="images/logo.svg" alt="" width="36" height="21">
+        Верстак
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="cart.html" aria-current="page">Корзина <span class="site-nav__count" data-cart-count>0</span></a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Корзина</li>
+          </ol>
+        </nav>
+        <h1 class="page-head__title">Корзина</h1>
+      </div>
+    </div>
+
+    <div class="layout container">
+      <section class="layout__main" aria-labelledby="cart-title">
+        <h2 class="visually-hidden" id="cart-title">Товары в корзине</h2>
+        <ul class="cart-list" id="cart-list"></ul>
+        <noscript><p>Для работы корзины нужен JavaScript. Включите его в браузере.</p></noscript>
+        <div class="empty-state" id="cart-empty" hidden>
+          <h3 class="empty-state__title">В корзине пока пусто</h3>
+          <p class="empty-state__text">Выберите стол в каталоге, и он появится здесь.</p>
+          <a class="button" href="catalog.html">Перейти в каталог</a>
+        </div>
+      </section>
+
+      <aside class="layout__aside note" id="cart-summary" aria-labelledby="summary-title" hidden>
+        <h2 class="note__title" id="summary-title">Ваш заказ</h2>
+        <p class="cart-summary__row"><span>Товаров</span> <span id="cart-total-count">0</span></p>
+        <p class="cart-summary__row"><span>Сумма</span> <span id="cart-subtotal">0 ₽</span></p>
+        <p class="cart-summary__row" id="cart-discount-row" hidden><span id="cart-discount-label">Скидка</span> <span id="cart-discount">0 ₽</span></p>
+        <p class="cart-summary__row cart-summary__row--total"><span>Итого</span> <span id="cart-total">0 ₽</span></p>
+
+        <form class="promo" id="promo-form">
+          <label class="order-form__label" for="promo-input">Промокод</label>
+          <div class="promo__row">
+            <input class="order-form__input" id="promo-input" name="promo" type="text" autocomplete="off" placeholder="STOL10">
+            <button class="button button--secondary" type="submit">Применить</button>
+          </div>
+          <p class="promo__message" id="promo-message" role="status"></p>
+        </form>
+
+        <div class="cart-summary__actions">
+          <a class="button" href="order.html">Оформить заявку</a>
+          <button class="button button--secondary" type="button" id="clear-cart">Очистить корзину</button>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner container">
+      <section class="site-footer__col" aria-labelledby="footer-about">
+        <h2 class="site-footer__title" id="footer-about">Верстак</h2>
+        <p class="site-footer__text">Столы из массива, которые делают в мастерской под Москвой. Работаем с 2014 года.</p>
+      </section>
+      <nav class="site-footer__col" aria-labelledby="footer-links">
+        <h2 class="site-footer__title" id="footer-links">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные столы</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <section class="site-footer__col" aria-labelledby="footer-contacts">
+        <h2 class="site-footer__title" id="footer-contacts">Контакты</h2>
+        <address class="site-footer__text">
+          Москва, ул. Столярная, 12<br>
+          <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+          <a class="site-footer__link" href="mailto:hello@verstak.example">hello@verstak.example</a>
+        </address>
+      </section>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

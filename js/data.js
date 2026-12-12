@@ -42,3 +42,12 @@ const products = [
     description: 'Узкая стойка 130×40 см с полкой для бутылок и стаканов.' }
 ];
 
+
+// Цену показываем с пробелами: 14900 -> «14 900 ₽»
+function formatPrice(price) {
+  return price.toLocaleString('ru-RU') + ' ₽';
+}
+
+function findProduct(id) {
+  return products.find((product) => product.id === id);
+}
