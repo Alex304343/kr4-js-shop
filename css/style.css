@@ -473,7 +473,8 @@ button:disabled:hover {
   padding: var(--space-xs) 0;
 }
 
-.filters__select {
+.filters__select,
+.filters__input {
   width: 100%;
   padding: 10px;
   border: 1px solid var(--color-border);

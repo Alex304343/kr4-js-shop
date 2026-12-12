@@ -28,9 +28,10 @@ body {
 }
 
 .order-form__input,
+.filters__input,
 .filters__select {
   min-height: 44px;
-  font-size: 1rem;
+  font-size: 1rem; 
 }
 
 .order-form__checkbox {
@@ -67,7 +68,7 @@ fieldset.filters__group .filters__legend {
   width: 100%;
 }
 
-/* Таблицы: */
+/* Таблицы */
 .table-wrapper {
   overflow-x: auto;
 }

@@ -24,6 +24,7 @@
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина <span class="site-nav__count" data-cart-count>0</span></a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
@@ -56,50 +57,7 @@
           <h2 class="section__title" id="popular-title">Популярные столы</h2>
           <a class="section__link" href="catalog.html">Весь каталог</a>
         </div>
-        <div class="card-grid">
-        <article class="product-card product-card--hit">
-          <span class="product-card__badge product-card__badge--hit">Хит</span>
-          <img class="product-card__image" src="images/reika-oak-800.webp"
-            srcset="images/reika-oak-400.webp 400w, images/reika-oak-800.webp 800w, images/reika-oak-1200.webp 1200w"
-            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
-            alt="Письменный стол «Рейка»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Письменные</p>
-            <h3 class="product-card__title">Письменный стол «Рейка»</h3>
-            <p class="product-card__description">Лаконичный стол из дуба с широкой столешницей и узкими боковыми опорами.</p>
-            <p class="product-card__price">14 900 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card product-card--discount">
-          <span class="product-card__badge product-card__badge--discount">Скидка</span>
-          <img class="product-card__image" src="images/luna-800.webp"
-            srcset="images/luna-400.webp 400w, images/luna-800.webp 800w, images/luna-1200.webp 1200w"
-            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
-            alt="Журнальный стол «Луна»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Журнальные</p>
-            <h3 class="product-card__title">Журнальный стол «Луна»</h3>
-            <p class="product-card__description">Круглая столешница 90 см на четырёх наклонных ножках.</p>
-            <p class="product-card__price">7 900 ₽ <s class="product-card__old-price">9 900 ₽</s></p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card product-card--new">
-          <span class="product-card__badge product-card__badge--new">Новинка</span>
-          <img class="product-card__image" src="images/transformer-800.webp"
-            srcset="images/transformer-400.webp 400w, images/transformer-800.webp 800w, images/transformer-1200.webp 1200w"
-            sizes="(min-width: 1024px) 33vw, (min-width: 600px) 46vw, 92vw"
-            alt="Раскладной стол «Трансформер»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Обеденные</p>
-            <h3 class="product-card__title">Раскладной стол «Трансформер»</h3>
-            <p class="product-card__description">Из 80 в 140 см за десять секунд: боковые створки поднимаются без инструмента.</p>
-            <p class="product-card__price">16 300 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        </div>
+        <div class="card-grid" id="popular-list"></div>
       </div>
     </section>
 
@@ -171,6 +129,11 @@
   </footer>
 
   <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

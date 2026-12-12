@@ -24,6 +24,7 @@
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина <span class="site-nav__count" data-cart-count>0</span></a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
@@ -48,7 +49,7 @@
     <div class="layout container">
       <section class="layout__main" aria-labelledby="form-title">
         <h2 class="visually-hidden" id="form-title">Форма заявки</h2>
-        <form class="order-form order-form--wide" id="order-form" action="#" method="post" data-demo-form>
+        <form class="order-form order-form--wide" id="order-form" action="#" method="post" data-validate novalidate>
           <div class="order-form__row">
             <div class="order-form__field">
               <label class="order-form__label" for="order-name">Имя</label>
@@ -90,7 +91,7 @@
             <button class="button" type="submit">Отправить заявку</button>
             <button class="button button--secondary" type="reset">Очистить</button>
           </div>
-          <p class="order-form__message" data-form-message hidden>Спасибо, заявка принята. Ответим на почту в течение рабочего дня.</p>
+          <p class="order-form__message" data-form-message role="status" hidden>Спасибо, заявка принята. Ответим на почту в течение рабочего дня.</p>
         </form>
       </section>
 
@@ -135,6 +136,11 @@
   </footer>
 
   <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

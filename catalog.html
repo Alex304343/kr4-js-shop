@@ -24,6 +24,7 @@
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="product.html">Стол «Рейка»</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина <span class="site-nav__count" data-cart-count>0</span></a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
@@ -46,113 +47,44 @@
 
     <div class="catalog container">
       <aside class="filters" aria-labelledby="filters-title">
-        <h2 class="filters__title" id="filters-title">Фильтры</h2>
-        <form class="filters__form" action="catalog.html" method="get">
-          <fieldset class="filters__group">
-            <legend class="filters__legend">Тип стола</legend>
-            <label class="filters__option" for="f-dining"><input id="f-dining" name="type" type="checkbox" value="dining"> Обеденные</label>
-            <label class="filters__option" for="f-desk"><input id="f-desk" name="type" type="checkbox" value="desk"> Письменные</label>
-            <label class="filters__option" for="f-coffee"><input id="f-coffee" name="type" type="checkbox" value="coffee"> Журнальные</label>
-            <label class="filters__option" for="f-bar"><input id="f-bar" name="type" type="checkbox" value="bar"> Барные</label>
-          </fieldset>
+        <h2 class="filters__title" id="filters-title">Поиск и фильтры</h2>
+        <form class="filters__form" id="catalog-form">
           <div class="filters__group">
-            <label class="filters__legend" for="f-price">Цена</label>
-            <select class="filters__select" id="f-price" name="price">
-              <option value="">Любая</option>
-              <option value="10">до 10 000 ₽</option>
-              <option value="20">до 20 000 ₽</option>
-              <option value="30">до 30 000 ₽</option>
+            <label class="filters__legend" for="search-input">Название</label>
+            <input class="filters__input" id="search-input" name="search" type="search" placeholder="Например, Рейка" autocomplete="off">
+          </div>
+          <div class="filters__group">
+            <label class="filters__legend" for="category-select">Тип стола</label>
+            <select class="filters__select" id="category-select" name="category">
+              <option value="all">Все</option>
+              <option value="dining">Обеденные</option>
+              <option value="desk">Письменные</option>
+              <option value="coffee">Журнальные</option>
+              <option value="bar">Барные</option>
             </select>
           </div>
-          <button class="button filters__button" type="submit" disabled>Применить</button>
-          <p class="filters__note">это мок :)</p>
+          <div class="filters__group">
+            <label class="filters__legend" for="sort-select">Сортировка</label>
+            <select class="filters__select" id="sort-select" name="sort">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Сначала дешёвые</option>
+              <option value="price-desc">Сначала дорогие</option>
+              <option value="title">По названию (А–Я)</option>
+            </select>
+          </div>
+          <button class="button button--secondary filters__button" type="button" data-reset-filters>Сбросить</button>
         </form>
       </aside>
 
       <section class="catalog__list" id="cards" aria-labelledby="cards-title">
         <h2 class="visually-hidden" id="cards-title">Список столов</h2>
-        <div class="card-grid card-grid--catalog">
-        <article class="product-card product-card--hit">
-          <span class="product-card__badge product-card__badge--hit">Хит</span>
-          <img class="product-card__image" src="images/reika-oak-800.webp"
-            srcset="images/reika-oak-400.webp 400w, images/reika-oak-800.webp 800w, images/reika-oak-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Письменный стол «Рейка»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Письменные</p>
-            <h3 class="product-card__title">Письменный стол «Рейка»</h3>
-            <p class="product-card__description">Лаконичный стол из дуба с широкой столешницей и узкими боковыми опорами.</p>
-            <p class="product-card__price">14 900 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card">
-          <img class="product-card__image" src="images/topolya-800.webp"
-            srcset="images/topolya-400.webp 400w, images/topolya-800.webp 800w, images/topolya-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Обеденный стол «Тополь»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Обеденные</p>
-            <h3 class="product-card__title">Обеденный стол «Тополь»</h3>
-            <p class="product-card__description">Стол на шесть персон 1600×800 мм. Массив ясеня, масляное покрытие.</p>
-            <p class="product-card__price">21 500 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card product-card--discount">
-          <span class="product-card__badge product-card__badge--discount">Скидка</span>
-          <img class="product-card__image" src="images/luna-800.webp"
-            srcset="images/luna-400.webp 400w, images/luna-800.webp 800w, images/luna-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Журнальный стол «Луна»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Журнальные</p>
-            <h3 class="product-card__title">Журнальный стол «Луна»</h3>
-            <p class="product-card__description">Круглая столешница 90 см на четырёх наклонных ножках.</p>
-            <p class="product-card__price">7 900 ₽ <s class="product-card__old-price">9 900 ₽</s></p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card">
-          <img class="product-card__image" src="images/shturman-800.webp"
-            srcset="images/shturman-400.webp 400w, images/shturman-800.webp 800w, images/shturman-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Письменный стол «Штурман»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Письменные</p>
-            <h3 class="product-card__title">Письменный стол «Штурман»</h3>
-            <p class="product-card__description">Рабочий стол с тумбой на три ящика и кабель-каналом под столешницей.</p>
-            <p class="product-card__price">18 700 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card">
-          <img class="product-card__image" src="images/mostik-800.webp"
-            srcset="images/mostik-400.webp 400w, images/mostik-800.webp 800w, images/mostik-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Барный стол «Мостик»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Барные</p>
-            <h3 class="product-card__title">Барный стол «Мостик»</h3>
-            <p class="product-card__description">Высота 105 см, подножка из стали. Подходит для кухни-гостиной.</p>
-            <p class="product-card__price">12 400 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
-        <article class="product-card product-card--new">
-          <span class="product-card__badge product-card__badge--new">Новинка</span>
-          <img class="product-card__image" src="images/transformer-800.webp"
-            srcset="images/transformer-400.webp 400w, images/transformer-800.webp 800w, images/transformer-1200.webp 1200w"
-            sizes="(min-width: 1024px) 24vw, (min-width: 600px) 46vw, 92vw"
-            alt="Раскладной стол «Трансформер»" width="400" height="300" loading="lazy">
-          <div class="product-card__body">
-            <p class="product-card__category">Обеденные</p>
-            <h3 class="product-card__title">Раскладной стол «Трансформер»</h3>
-            <p class="product-card__description">Из 80 в 140 см за десять секунд: боковые створки поднимаются без инструмента.</p>
-            <p class="product-card__price">16 300 ₽</p>
-            <a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
-          </div>
-        </article>
+        <p class="catalog__count" id="result-count" role="status"></p>
+        <div class="card-grid card-grid--catalog" id="product-list"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <h3 class="empty-state__title">Ничего не найдено</h3>
+          <p class="empty-state__text">Попробуйте другое название или выберите «Все» в типе стола.</p>
+          <button class="button" type="button" data-reset-filters>Сбросить фильтры</button>
+          <a class="empty-state__link" href="order.html">Не нашли нужный стол? Оставьте заявку</a>
         </div>
       </section>
     </div>
@@ -186,6 +118,11 @@
   </footer>
 
   <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

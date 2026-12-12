@@ -24,6 +24,7 @@
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="product.html" aria-current="page">Стол «Рейка»</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина <span class="site-nav__count" data-cart-count>0</span></a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
@@ -70,6 +71,7 @@
         <p class="product__description">Столешница из цельного дуба 1400×650 мм на узких опорах. Под ней помещается системный блок, а справа есть полка для бумаг. Покрытие: твёрдое масло с воском, не оставляет следов от кружки.</p>
         <p class="product__price">14 900 ₽ <span class="product__price-note">с доставкой по Москве</span></p>
         <div class="product__actions">
+          <button class="button" type="button" data-add-to-cart="1">В корзину</button>
           <button class="button" type="button" data-dialog-open="quick-dialog">Быстрая заявка</button>
           <a class="button button--secondary" href="order.html">Полная заявка</a>
         </div>
@@ -165,7 +167,7 @@
       <button class="quick-dialog__close" type="button" data-dialog-close aria-label="Закрыть окно">×</button>
       <h2 class="quick-dialog__title" id="quick-title">Быстрая заявка на «Рейку»</h2>
       <p class="quick-dialog__text">Оставьте телефон, и мастер перезвонит в течение рабочего дня.</p>
-      <form class="order-form" action="#" method="post" data-demo-form>
+      <form class="order-form" action="#" method="post" data-validate novalidate>
         <div class="order-form__field">
           <label class="order-form__label" for="quick-name">Имя</label>
           <input class="order-form__input" id="quick-name" name="name" type="text" autocomplete="name" required>
@@ -182,10 +184,15 @@
           <button class="button" type="submit">Отправить</button>
           <button class="button button--secondary" type="button" data-dialog-close>Отмена</button>
         </div>
-        <p class="order-form__message" data-form-message hidden>Заявка отправлена. Мы перезвоним в течение рабочего дня.</p>
+        <p class="order-form__message" data-form-message role="status" hidden>Заявка отправлена. Мы перезвоним в течение рабочего дня.</p>
       </form>
     </div>
   </dialog>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
